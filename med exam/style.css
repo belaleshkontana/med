@@ -1,0 +1,203 @@
+body {
+background-color: #f4f7fb;
+color: #102040;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0; }
+/* Header style */
+.header {
+background-color: #3157c9;
+color: white;
+padding: 25px; }
+.header h1 {
+font-size: 36px; }
+.header a {
+color: white;
+margin: 10px;
+text-decoration: none; }
+/* General section style */
+.section {
+background-color: white;
+padding: 30px;
+margin: 15px;
+border: 1px solid #d9e2f3;
+border-radius: 12px; }
+/* Hero section */
+.hero img {
+width: 150px;
+border-radius: 50%; }
+.hero h2 {
+font-size: 30px;
+color: #102040; }
+.hero h3 {
+color: #3157c9; }
+/* كمل من هنا بقية الستايل */
+
+
+ 
+/* ===== About Me section ===== */
+/* ID Selector */
+.about {
+  background-color: #edfff5;
+}
+ 
+.about h2 {
+  color: #23a960;
+  font-size: 26px;
+  border-bottom: 2px solid #23a960 ;
+  padding-bottom: 12px;
+}
+ 
+.about mark {
+  background-color: #b7e4c7;
+  color: #102040;
+  padding: 5px;
+}
+ 
+/* Element Selector */
+blockquote {
+  background-color: #d4f4dd;
+  color: #1b9c54;
+  font-size: 15px;
+  font-style: italic;
+  padding: 15px 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: none;
+  max-width: 500px;
+}
+ 
+/* skills section*/
+.skills {
+  background-color: #fff6e5;
+  border: 1px solid #f8dfae;
+}
+ 
+.skills h2 {
+  color: #d98c00;
+  font-size: 26px;
+  border-bottom: 2px solid #d98c00;
+  padding-bottom: 8px;
+}
+ 
+/* Element Selector */
+ul {
+  list-style: none;
+  margin: 20px 0;
+}
+ 
+li {
+  font-size: 16px;
+  padding: 12px;
+  margin: 10px ;
+}
+ 
+/*My Projects section */
+.projects {
+  background-color: #f3e8fa;
+  border: 1px solid #d3c1f4;
+}
+ 
+.projects h2 {
+  color: #6c3fc5;
+  font-size: 26px;
+  border-bottom: 2px solid #6c3fc5;
+  padding-bottom: 8px;
+}
+ 
+/* Class Selector */
+.project {
+  background-color: white;
+  padding: 15px;
+  margin: 12px auto;
+  border: 1px solid #d4c5f0;
+  border-radius: 10px;
+  max-width: 450px;
+  text-align: right;
+}
+ 
+.project h3 {
+  color: #6c3fc5;
+  text-align: left;
+}
+ 
+.project p {
+  font-size: 14px;
+  
+  text-align: left;
+}
+ 
+.project a {
+  background-color: #6c3fc5;
+  color: white;
+  font-size: 13px;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+ 
+/*Contact Me section*/
+#contact {
+  background-color: #fadee3;
+  border: 1px solid #f0b1bc;
+}
+ 
+#contact h2 {
+  color: #b62155;
+  font-size: 26px;
+  border-bottom: 2px solid #b62155;
+  padding-bottom: 8px;
+}
+ 
+/* Element Selector */
+form {
+  max-width: 450px;
+  /* margin: 20px auto 0; */
+  text-align: left;
+}
+ 
+label {
+  font-size: 14px;
+  padding-bottom:30px;
+}
+ 
+input {
+  width: 100%;
+  font-size: 14px;
+  padding: 10px;
+  margin: 0;
+  border: 1px solid #ffb6c3;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+ 
+textarea {
+  width: 100%;
+  font-size: 14px;
+  padding: 10px;
+  margin: 0;
+  border: 1px solid #ffb6c3;
+  border-radius: 6px;
+  background-color: #ffffff;
+  height: 90px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+ 
+input[type="submit"] {
+  background-color: #b62155;
+  color: white;
+  font-size: 15px;
+  padding: 12px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  width: auto;
+}
+.footer {
+  background-color: #6c8ef4;
+  color: white;
+  font-size: 13px;
+  padding: 15px;
+}
